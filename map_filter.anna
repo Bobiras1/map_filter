@@ -1,0 +1,7 @@
+# map_filter.anna
+nums := list(range(10))
+evens := [x for x in nums if x % 2 == 0]
+doubles := [x*2 for x in evens]
+print "nums:", nums
+print "evens:", evens
+print "doubles:", doubles
